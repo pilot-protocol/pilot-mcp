@@ -1,5 +1,7 @@
 # pilotprotocol-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pilot-protocol-pilot-mcp-12f87b64/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pilot-protocol-pilot-mcp-12f87b64)
+
 The npm package is **`pilotprotocol-mcp`**. Its historical executable name is
 `pilot-mcp`; the unrelated npm package named `pilot-mcp` is not Pilot
 Protocol's adapter and is never installed by these instructions.
